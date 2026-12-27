@@ -68,7 +68,7 @@ int main()
 	   Matrix result = m1.inverse();
 	   result.display(result);
 	   break;
-   }
+   }default:cout<<"ERROR";
    }
     return 0;
 }
