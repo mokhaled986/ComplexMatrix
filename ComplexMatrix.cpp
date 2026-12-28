@@ -592,7 +592,8 @@ void Matrix::getOperator(char o, Matrix m1) const
 		m2.isError(s2);
 		if (m2.isError(s2)) { cout << "ERROR"; return; }
 		Matrix result = m1 / m2;
-		if (result.isError(s2))return;
+		if (result.isError(s2)){
+			cout<<"ERROR";return;};
 		result.display(result);
 		break;
 	}case'^': {
