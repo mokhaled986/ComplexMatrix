@@ -606,7 +606,7 @@ void Matrix::getOperator(char o, Matrix m1) const
 	case'd': {
 		bool error = false;
 		Complex result = m1.determinant(error);
-		if (error)cout << "Error";
+		if (error)cout << "ERROR";
 		else result.display();
 		break;
 	}
